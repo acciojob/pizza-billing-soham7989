@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizza Bill Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Pizza Bill Generator</h2>
+    
+    <label>Select Pizza Type:</label>
+    <select id="type">
+      <option value="regular">Regular Pizza</option>
+      <option value="deluxe">Deluxe Pizza</option>
+    </select>
+
+    <label>Choose Variant:</label>
+    <select id="variant">
+      <option value="veg">Veg</option>
+      <option value="nonveg">Non-Veg</option>
+    </select>
+
+    <label><input type="checkbox" id="cheese"> Add Extra Cheese</label>
+    <label><input type="checkbox" id="toppings"> Add Extra Toppings</label>
+    <label><input type="checkbox" id="paperbag"> Add Paper Bag</label>
+
+    <button onclick="generateBill()">Generate Bill</button>
+
+    <pre id="bill_output"></pre>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
